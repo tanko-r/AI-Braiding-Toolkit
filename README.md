@@ -6,7 +6,7 @@
 
 ## What is Braiding?
 
-![Braiding Diagram](docs/braiding-diagram.jfif)
+<img src="image.png" width="200" height="100">![Braiding Diagram](docs/braiding-diagram.jfif)</img>
 
 *Credit: [Benjamin Alarie on LinkedIn](https://www.linkedin.com/posts/balarie_ive-found-a-surprisingly-effective-strategy-activity-7426991472597532672-zhlb/)*
 
