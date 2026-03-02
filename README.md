@@ -8,9 +8,9 @@
 
 ![Braiding Diagram](docs/braiding-diagram.jfif)
 
-*Credit: [Balarie on LinkedIn](https://www.linkedin.com/posts/balarie_ive-found-a-surprisingly-effective-strategy-activity-7426991472597532672-zhlb/)*
+*Credit: [Benjamin Alarie on LinkedIn](https://www.linkedin.com/posts/balarie_ive-found-a-surprisingly-effective-strategy-activity-7426991472597532672-zhlb/)*
 
-**Braiding** is a prompting strategy that exploits the strengths of multiple AI models by running them in parallel, selecting the strongest output, and feeding it back into the other models for refinement — repeating until convergence.
+**Braiding** is a prompting strategy that exploits the strengths of multiple AI models by running them in parallel, selecting the strongest output, and feeding it back into the other models for refinement — repeating until convergence.  [Benjamin Alarie first posted about this on LinkedIn](https://www.linkedin.com/posts/balarie_ive-found-a-surprisingly-effective-strategy-activity-7426991472597532672-zhlb/)
 
 The process:
 
